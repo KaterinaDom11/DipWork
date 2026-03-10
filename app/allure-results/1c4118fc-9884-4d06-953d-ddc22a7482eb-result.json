@@ -1,0 +1,53 @@
+{
+    "name": "cancelCreatNews",
+    "start": 1773162378386,
+    "stop": 1773162390963,
+    "stage": "finished",
+    "description": null,
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "1c4118fc-9884-4d06-953d-ddc22a7482eb",
+    "historyId": "99bb1d077d34e5d617ca800dbd957f4b",
+    "fullName": "ru.iteco.fmhandroid.ui.tests.CreatorNewsTest.cancelCreatNews",
+    "labels": [
+        {
+            "name": "package",
+            "value": "ru.iteco.fmhandroid.ui.tests"
+        },
+        {
+            "name": "testClass",
+            "value": "ru.iteco.fmhandroid.ui.tests.CreatorNewsTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "cancelCreatNews"
+        },
+        {
+            "name": "suite",
+            "value": "ru.iteco.fmhandroid.ui.tests.CreatorNewsTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: androidx.test.runner.AndroidJUnitRunner(147)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        }
+    ]
+}

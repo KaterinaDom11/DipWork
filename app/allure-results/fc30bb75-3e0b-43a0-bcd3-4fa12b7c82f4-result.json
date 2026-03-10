@@ -1,0 +1,56 @@
+{
+    "name": "successfulLoginTest2",
+    "start": 1773158178676,
+    "stop": 1773158192445,
+    "stage": "finished",
+    "description": null,
+    "descriptionHtml": null,
+    "status": "broken",
+    "statusDetails": {
+        "message": "Элемент не найден за 5000 мс",
+        "trace": "java.lang.RuntimeException: Элемент не найден за 5000 мс\n\tat ru.iteco.fmhandroid.ui.utils.EspressoUtils$1.perform(EspressoUtils.java:40)\n\tat androidx.test.espresso.ViewInteraction$SingleExecutionViewAction.perform(ViewInteraction.java:2)\n\tat androidx.test.espresso.ViewInteraction.doPerform(ViewInteraction.java:25)\n\tat androidx.test.espresso.ViewInteraction.-$$Nest$mdoPerform(Unknown Source:0)\n\tat androidx.test.espresso.ViewInteraction$1.call(ViewInteraction.java:7)\n\tat androidx.test.espresso.ViewInteraction$1.call(ViewInteraction.java:1)\n\tat java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat android.os.Handler.handleCallback(Handler.java:996)\n\tat android.os.Handler.dispatchMessage(Handler.java:110)\n\tat android.os.Looper.loopOnce(Looper.java:210)\n\tat android.os.Looper.loop(Looper.java:302)\n\tat android.app.ActivityThread.main(ActivityThread.java:9675)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)\n"
+    },
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "fc30bb75-3e0b-43a0-bcd3-4fa12b7c82f4",
+    "historyId": "832af2d982b7b4f960d2ed86b7583ce6",
+    "fullName": "ru.iteco.fmhandroid.ui.tests.LoginUpTest.successfulLoginTest2",
+    "labels": [
+        {
+            "name": "package",
+            "value": "ru.iteco.fmhandroid.ui.tests"
+        },
+        {
+            "name": "testClass",
+            "value": "ru.iteco.fmhandroid.ui.tests.LoginUpTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "successfulLoginTest2"
+        },
+        {
+            "name": "suite",
+            "value": "ru.iteco.fmhandroid.ui.tests.LoginUpTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: androidx.test.runner.AndroidJUnitRunner(146)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        }
+    ]
+}

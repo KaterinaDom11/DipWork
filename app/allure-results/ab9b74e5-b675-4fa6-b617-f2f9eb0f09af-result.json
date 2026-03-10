@@ -1,0 +1,53 @@
+{
+    "name": "unsuccessfulLoginTest_No_Password",
+    "start": 1773161447221,
+    "stop": 1773161454328,
+    "stage": "finished",
+    "description": null,
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "ab9b74e5-b675-4fa6-b617-f2f9eb0f09af",
+    "historyId": "fa188c0a17578f9dbd0852b107939a73",
+    "fullName": "ru.iteco.fmhandroid.ui.tests.LoginUpTest.unsuccessfulLoginTest_No_Password",
+    "labels": [
+        {
+            "name": "package",
+            "value": "ru.iteco.fmhandroid.ui.tests"
+        },
+        {
+            "name": "testClass",
+            "value": "ru.iteco.fmhandroid.ui.tests.LoginUpTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "unsuccessfulLoginTest_No_Password"
+        },
+        {
+            "name": "suite",
+            "value": "ru.iteco.fmhandroid.ui.tests.LoginUpTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: androidx.test.runner.AndroidJUnitRunner(148)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        }
+    ]
+}

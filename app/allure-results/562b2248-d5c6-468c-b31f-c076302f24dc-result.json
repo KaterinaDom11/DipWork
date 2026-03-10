@@ -1,0 +1,53 @@
+{
+    "name": "creatNewsNonTime",
+    "start": 1773162401892,
+    "stop": 1773162412719,
+    "stage": "finished",
+    "description": null,
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "562b2248-d5c6-468c-b31f-c076302f24dc",
+    "historyId": "19311b0e2dc5cdad21fd9c8f9764784d",
+    "fullName": "ru.iteco.fmhandroid.ui.tests.CreatorNewsTest.creatNewsNonTime",
+    "labels": [
+        {
+            "name": "package",
+            "value": "ru.iteco.fmhandroid.ui.tests"
+        },
+        {
+            "name": "testClass",
+            "value": "ru.iteco.fmhandroid.ui.tests.CreatorNewsTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "creatNewsNonTime"
+        },
+        {
+            "name": "suite",
+            "value": "ru.iteco.fmhandroid.ui.tests.CreatorNewsTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: androidx.test.runner.AndroidJUnitRunner(147)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "name": "successfulLoginTest2",
+    "start": 1773157910562,
+    "stop": 1773157919747,
+    "stage": "finished",
+    "description": null,
+    "descriptionHtml": null,
+    "status": "passed",
+    "statusDetails": null,
+    "steps": [
+    ],
+    "attachments": [
+    ],
+    "parameters": [
+    ],
+    "uuid": "09ec8a30-4978-494c-a9ab-b14f010fb39c",
+    "historyId": "832af2d982b7b4f960d2ed86b7583ce6",
+    "fullName": "ru.iteco.fmhandroid.ui.tests.LoginUpTest.successfulLoginTest2",
+    "labels": [
+        {
+            "name": "package",
+            "value": "ru.iteco.fmhandroid.ui.tests"
+        },
+        {
+            "name": "testClass",
+            "value": "ru.iteco.fmhandroid.ui.tests.LoginUpTest"
+        },
+        {
+            "name": "testMethod",
+            "value": "successfulLoginTest2"
+        },
+        {
+            "name": "suite",
+            "value": "ru.iteco.fmhandroid.ui.tests.LoginUpTest"
+        },
+        {
+            "name": "host",
+            "value": "localhost"
+        },
+        {
+            "name": "thread",
+            "value": "Instr: androidx.test.runner.AndroidJUnitRunner(145)"
+        },
+        {
+            "name": "framework",
+            "value": "junit4"
+        },
+        {
+            "name": "language",
+            "value": "kotlin"
+        }
+    ]
+}
